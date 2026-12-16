@@ -2,7 +2,7 @@ name: Unzip Source
 on:
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: write workflow: write
 jobs:
   unzip:
     runs-on: ubuntu-latest
