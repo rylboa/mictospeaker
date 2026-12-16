@@ -1,0 +1,6 @@
+{
+  "name": "SuaraLink Studio — Mic Android ke Speaker Bluetooth (Kotlin)",
+  "description": "Aplikasi streaming audio real-time dari mikrofon ke speaker Bluetooth lengkap dengan kontrol volume, EQ, dan generator proyek Android Kotlin siap kompilasi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
